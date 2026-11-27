@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner](banner.png)
+![Banner](banner.jpg)
 
 # YASH PRATAP
 
