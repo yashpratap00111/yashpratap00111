@@ -1,25 +1,60 @@
 <div align="center">
 
-<img src="profile.png" alt="Yash Pratap" width="180" style="border-radius: 50%;" />
+![Banner](banner.png)
 
-# 👋 Hey Everyone, I'm Yash Pratap
+# YASH PRATAP
 
-### 💻 Welcome to My GitHub Universe!
+### B.Tech CSE · Cloud Computing @ IILM University, Greater Noida
 
-**B.Tech CSE | Cloud Computing @ IILM University, Greater Noida | Interested in Agentic AI, Problem Solving & Emerging Technologies**
+`Cloud Computing` · `Agentic AI` · `Problem Solving` · `Emerging Technologies`
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-pratap-50a169383/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yashpratap00111)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashpratap0157@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/exclusive_yash0/)
 
 </div>
 
 ---
 
-- 🎓 **B.Tech Computer Science student specializing in Cloud Computing** — IILM University, Greater Noida
-- 🤖 **Interested in Agentic AI** — exploring how intelligent systems can automate tasks and create practical solutions
-- ☁️ **AWS Academy Graduate — Cloud Developing** (91.25% · Credly verified)
-- 🚀 Building **StudySpot** — library seat booking on Azure (live, end-to-end tested)
-- 📦 Building **StockPilot** — multi-channel e-commerce & inventory admin dashboard
-- 🧩 I enjoy **solving problems, experimenting with emerging technologies**, and learning how AI agents can make systems smarter and more efficient
-- 🌱 **Constantly learning** and building skills for the future of tech
-- 💬 Ask me about **AWS, Azure, Java, DSA, Agentic AI, or cloud deployments**
+## 🔗 About Me
+
+I'm **Yash Pratap**, a Computer Science student specialising in **Cloud Computing** at IILM University, Greater Noida.
+
+I enjoy turning programming concepts into working software, understanding how systems fit together, and improving one project at a time. My interests include **cloud computing, Agentic AI, and problem-solving** — exploring how intelligent systems can automate tasks and create practical solutions.
+
+Outside coding, I'm constantly learning, experimenting with emerging technologies, and building skills for the future of tech.
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### Cloud & Tools
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### Technical Foundations
+
+`Data Structures` · `Algorithms` · `Object-Oriented Programming` · `Problem Solving` · `Cloud Architecture` · `Databases`
+
+---
+
+## 📁 Featured Projects
+
+| | |
+|---|---|
+| **StudySpot** — Library seat & study-room booking | **StockPilot** — Admin operations dashboard |
+| Students pick date/time slots, get a booking confirmation, view/cancel bookings; staff manage spaces — with no double-booking. | Multi-channel e-commerce & inventory admin: products, orders, warehouses, shipping, returns, analytics. |
+| `Azure Functions` `Table Storage` `Bicep` | `React` `Vite` `TypeScript` `Cosmos DB` |
+| [Live demo ↗](https://studyspotlrwqysedp2b2m.z29.web.core.windows.net/) | [View repository ↗](https://github.com/yashpratap00111/Stockpilot) |
 
 ---
 
@@ -38,41 +73,6 @@
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yashpratap00111&theme=tokyonight)](https://github.com/yashpratap00111)
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yashpratap00111&theme=tokyo-night)
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| **StudySpot** | Library seat & study-room booking — students pick date/time slots, staff manage spaces, no double-booking | Azure Functions · Table Storage · Bicep |
-| **StockPilot** | Admin operations dashboard for multi-channel e-commerce & inventory | React · Vite · TypeScript · Cosmos DB |
-| **DSA Notes** | Exam-ready DSA question bank & deep notes (80 questions solved) | Java · C |
-
----
-
-## 📫 Connect with me
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashpratap0157@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-pratap-50a169383/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/exclusive_yash0/)
-
----
-
-<div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=yashpratap00111&color=blue&style=flat-square)
 
